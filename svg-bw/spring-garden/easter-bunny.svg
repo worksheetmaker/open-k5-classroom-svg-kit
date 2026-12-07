@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+<rect width="128" height="128" fill="#FFFFFF"/>
+<ellipse cx="48" cy="34" rx="11" ry="26" transform="rotate(-10 48 34)" fill="#FFFFFF" stroke="#141518" stroke-width="3.2"/>
+        <ellipse cx="48" cy="36" rx="5.5" ry="17" transform="rotate(-10 48 36)" fill="#FFFFFF" stroke="#141518" stroke-width="2.2"/>
+        <ellipse cx="80" cy="34" rx="11" ry="26" transform="rotate(10 80 34)" fill="#FFFFFF" stroke="#141518" stroke-width="3.2"/>
+        <ellipse cx="80" cy="36" rx="5.5" ry="17" transform="rotate(10 80 36)" fill="#FFFFFF" stroke="#141518" stroke-width="2.2"/>
+        <circle cx="64" cy="76" r="32" fill="#FFFFFF" stroke="#141518" stroke-width="3.4"/>
+        <circle cx="52" cy="72" r="4" fill="#141518"/><circle cx="76" cy="72" r="4" fill="#141518"/>
+        <ellipse cx="64" cy="80" rx="5.5" ry="4" fill="#FFFFFF" stroke="#141518" stroke-width="2.2"/>
+        <path d="M 64,84 Q 58,92 52,88 M 64,84 Q 70,92 76,88" fill="none" stroke="#141518" stroke-width="2.6" stroke-linecap="round"/>
+        <path d="M 28,78 L 42,80 M 28,86 L 42,85 M 100,78 L 86,80 M 100,86 L 86,85" stroke="#141518" stroke-width="2.2" stroke-linecap="round"/>
+</svg>

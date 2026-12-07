@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+<defs><clipPath id="aw-cane-clip-col"><path d="M 57,108 C 51,108 47,104 47,98 V 44 C 47,21 76,14 92,26 C 102,34 102,52 90,56 C 84,58 80,54 80,48 C 80,41 74,36 68,40 C 66,42 66,44 66,48 V 98 C 66,104 62,108 57,108 Z"/></clipPath></defs>
+        <path d="M 57,108 C 51,108 47,104 47,98 V 44 C 47,21 76,14 92,26 C 102,34 102,52 90,56 C 84,58 80,54 80,48 C 80,41 74,36 68,40 C 66,42 66,44 66,48 V 98 C 66,104 62,108 57,108 Z" fill="#FFFFFF" stroke="none"/>
+        <g clip-path="url(#aw-cane-clip-col)">
+          <polygon points="40,94 74,78 74,89 40,105" fill="#EF4444" stroke="#141518" stroke-width="2.4"/>
+          <polygon points="40,72 74,56 74,67 40,83" fill="#EF4444" stroke="#141518" stroke-width="2.4"/>
+          <polygon points="40,50 74,34 74,45 40,61" fill="#EF4444" stroke="#141518" stroke-width="2.4"/>
+          <polygon points="62,14 75,44 86,40 73,10" fill="#EF4444" stroke="#141518" stroke-width="2.4"/>
+          <polygon points="78,42 106,32 106,43 78,53" fill="#EF4444" stroke="#141518" stroke-width="2.4"/>
+        </g>
+        <path d="M 57,108 C 51,108 47,104 47,98 V 44 C 47,21 76,14 92,26 C 102,34 102,52 90,56 C 84,58 80,54 80,48 C 80,41 74,36 68,40 C 66,42 66,44 66,48 V 98 C 66,104 62,108 57,108 Z" fill="none" stroke="#141518" stroke-width="3.4" stroke-linejoin="round"/>
+</svg>

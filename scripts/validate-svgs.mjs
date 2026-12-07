@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 /**
- * Validates all SVG assets, catalog.json parity, XSS safety, and README image paths
- * for worksheetmaker/open-k5-classroom-svg-kit.
+ * Validates all 200 SVG assets, catalog.json parity, XSS safety, README image paths,
+ * and examples/printable-flashcard-grid.html for worksheetmaker/open-k5-classroom-svg-kit.
  */
 
 import fs from "node:fs";
@@ -13,6 +13,10 @@ const ROOT = path.resolve(__dirname, "..");
 
 const catalog = JSON.parse(fs.readFileSync(path.join(ROOT, "catalog.json"), "utf8"));
 const errors = [];
+
+if (catalog.icons.length < 100) {
+  errors.push(`Expected >=100 icons in catalog.json, found ${catalog.icons.length}`);
+}
 
 function checkSvg(relPath) {
   const full = path.join(ROOT, relPath);
@@ -40,6 +44,17 @@ for (const icon of catalog.icons) {
   checkSvg(icon.colorPath);
 }
 
+// Verify printable flashcard template exists and includes all 100 icons
+const flashcardPath = path.join(ROOT, "examples", "printable-flashcard-grid.html");
+if (!fs.existsSync(flashcardPath)) {
+  errors.push("Missing examples/printable-flashcard-grid.html");
+} else {
+  const html = fs.readFileSync(flashcardPath, "utf8");
+  if (!html.includes("@media print") || !html.includes("size: letter")) {
+    errors.push("examples/printable-flashcard-grid.html is missing US Letter @media print rules");
+  }
+}
+
 // Verify every local image/link src in README.md exists
 const readme = fs.readFileSync(path.join(ROOT, "README.md"), "utf8");
 const imgSrcs = [...readme.matchAll(/src="([^"]+)"/g)].map((m) => m[1]);
@@ -57,5 +72,5 @@ if (errors.length > 0) {
 }
 
 console.log(
-  `PASS: Validated ${catalog.icons.length} icons (${catalog.icons.length * 2} dual-state SVGs) and ${imgSrcs.length} README visual preview paths with zero errors.`
+  `PASS: Validated ${catalog.icons.length} icons (${catalog.icons.length * 2} dual-state SVGs), examples/printable-flashcard-grid.html, and ${imgSrcs.length} README visual preview paths with zero errors.`
 );

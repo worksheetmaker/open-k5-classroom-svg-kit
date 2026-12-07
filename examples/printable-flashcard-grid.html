@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Printable K-5 Classroom Flashcards (100 MIT SVGs — US Letter 3x3)</title>
+  <style>
+    :root {
+      --ink: #111827;
+      --muted: #4b5563;
+      --accent: #1b4d3e;
+      --border: #9ca3af;
+      --bg: #f8fafc;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      color: var(--ink);
+      background: var(--bg);
+    }
+    .toolbar {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      background: #ffffff;
+      border-bottom: 1px solid #e5e7eb;
+      padding: 12px 20px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .toolbar-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+    }
+    .brand {
+      font-weight: 700;
+      font-size: 15px;
+      color: var(--accent);
+    }
+    select, button, label {
+      font-size: 13px;
+    }
+    select {
+      padding: 6px 10px;
+      border: 1px solid #d1d5db;
+      border-radius: 6px;
+      background: #fff;
+    }
+    button.print-btn {
+      background: var(--accent);
+      color: #fff;
+      border: none;
+      border-radius: 6px;
+      padding: 7px 14px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    button.print-btn:hover { opacity: 0.92; }
+    .meta-note {
+      max-width: 8.5in;
+      margin: 12px auto 0;
+      padding: 0 12px;
+      font-size: 12px;
+      color: var(--muted);
+      display: flex;
+      justify-content: space-between;
+    }
+    .meta-note a { color: var(--accent); text-decoration: none; }
+    .sheet {
+      width: 8.5in;
+      min-height: 11in;
+      margin: 14px auto 24px;
+      padding: 0.45in;
+      background: #ffffff;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      grid-template-rows: repeat(3, 1fr);
+      gap: 0.16in;
+      page-break-after: always;
+      break-after: page;
+    }
+    .sheet:last-of-type {
+      page-break-after: auto;
+      break-after: auto;
+    }
+    .card {
+      border: 1.5px dashed var(--border);
+      border-radius: 10px;
+      padding: 14px 10px 12px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: space-between;
+      text-align: center;
+      background: #ffffff;
+    }
+    .card.no-cut {
+      border-style: solid;
+      border-color: #d1d5db;
+    }
+    .card img {
+      width: 1.65in;
+      height: 1.65in;
+      object-fit: contain;
+    }
+    .card-label {
+      font-size: 16px;
+      font-weight: 700;
+      letter-spacing: 0.01em;
+      color: var(--ink);
+      margin-top: 8px;
+    }
+    .card-cat {
+      font-size: 10px;
+      color: #6b7280;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+    }
+    .hide-labels .card-label,
+    .hide-labels .card-cat { display: none; }
+
+    @page {
+      size: letter portrait;
+      margin: 0;
+    }
+    @media print {
+      body { background: #ffffff; }
+      .toolbar, .meta-note { display: none !important; }
+      .sheet {
+        margin: 0;
+        box-shadow: none;
+        width: 8.5in;
+        height: 11in;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="toolbar">
+    <div class="toolbar-group">
+      <span class="brand">K-5 Printable Flashcard Grid (US Letter 3×3)</span>
+      <label>
+        Mode:
+        <select id="modeSelect">
+          <option value="bw" selected>Ink-Saver B&amp;W (Photocopier Ready)</option>
+          <option value="color">Classroom Color</option>
+        </select>
+      </label>
+      <label>
+        Theme:
+        <select id="catSelect">
+          <option value="back-to-school" selected>Back to School (17)</option>
+          <option value="autumn-harvest">Autumn &amp; Harvest (17)</option>
+          <option value="winter-cozy">Winter &amp; Cozy (17)</option>
+          <option value="earth-science">Earth Day &amp; Science (17)</option>
+          <option value="spring-garden">Spring Garden (16)</option>
+          <option value="discovery-hunt">Discovery &amp; Hunt (16)</option>
+          <option value="all">All 100 Icons (12 Pages)</option>
+        </select>
+      </label>
+      <label><input type="checkbox" id="labelsToggle" checked /> Word Labels</label>
+      <label><input type="checkbox" id="cutToggle" checked /> Scissor Cut Lines</label>
+    </div>
+    <button class="print-btn" onclick="window.print()">Print / Save US Letter PDF</button>
+  </header>
+
+  <div class="meta-note">
+    <span id="statusText">Showing 17 flashcards (2 US Letter pages)</span>
+    <span>MIT Open SVG Kit · More free printables at <a href="https://worksheetmaker.app" target="_blank" rel="noopener">WorksheetMaker.app</a></span>
+  </div>
+
+  <main id="sheetsRoot"></main>
+
+  <script>
+    const ICONS = [{"id":"book-stack","label":"Book Stack","category":"back-to-school","bwPath":"svg-bw/back-to-school/book-stack.svg","colorPath":"svg-color/back-to-school/book-stack.svg"},{"id":"chalkboard","label":"Chalkboard","category":"back-to-school","bwPath":"svg-bw/back-to-school/chalkboard.svg","colorPath":"svg-color/back-to-school/chalkboard.svg"},{"id":"classroom-globe","label":"Classroom Globe","category":"back-to-school","bwPath":"svg-bw/back-to-school/classroom-globe.svg","colorPath":"svg-color/back-to-school/classroom-globe.svg"},{"id":"crayon-box","label":"Crayon Box","category":"back-to-school","bwPath":"svg-bw/back-to-school/crayon-box.svg","colorPath":"svg-color/back-to-school/crayon-box.svg"},{"id":"glue-stick","label":"Glue Stick","category":"back-to-school","bwPath":"svg-bw/back-to-school/glue-stick.svg","colorPath":"svg-color/back-to-school/glue-stick.svg"},{"id":"gold-trophy","label":"Gold Trophy","category":"back-to-school","bwPath":"svg-bw/back-to-school/gold-trophy.svg","colorPath":"svg-color/back-to-school/gold-trophy.svg"},{"id":"gym-sneaker","label":"Gym Sneaker","category":"back-to-school","bwPath":"svg-bw/back-to-school/gym-sneaker.svg","colorPath":"svg-color/back-to-school/gym-sneaker.svg"},{"id":"gym-whistle","label":"Gym Whistle","category":"back-to-school","bwPath":"svg-bw/back-to-school/gym-whistle.svg","colorPath":"svg-color/back-to-school/gym-whistle.svg"},{"id":"library-card","label":"Library Card","category":"back-to-school","bwPath":"svg-bw/back-to-school/library-card.svg","colorPath":"svg-color/back-to-school/library-card.svg"},{"id":"lunchbox","label":"Lunchbox","category":"back-to-school","bwPath":"svg-bw/back-to-school/lunchbox.svg","colorPath":"svg-color/back-to-school/lunchbox.svg"},{"id":"paint-brush","label":"Paint Brush","category":"back-to-school","bwPath":"svg-bw/back-to-school/paint-brush.svg","colorPath":"svg-color/back-to-school/paint-brush.svg"},{"id":"pink-eraser","label":"Pink Eraser","category":"back-to-school","bwPath":"svg-bw/back-to-school/pink-eraser.svg","colorPath":"svg-color/back-to-school/pink-eraser.svg"},{"id":"raised-hand","label":"Raised Hand","category":"back-to-school","bwPath":"svg-bw/back-to-school/raised-hand.svg","colorPath":"svg-color/back-to-school/raised-hand.svg"},{"id":"red-apple","label":"Red Apple","category":"back-to-school","bwPath":"svg-bw/back-to-school/red-apple.svg","colorPath":"svg-color/back-to-school/red-apple.svg"},{"id":"safety-scissors","label":"Safety Scissors","category":"back-to-school","bwPath":"svg-bw/back-to-school/safety-scissors.svg","colorPath":"svg-color/back-to-school/safety-scissors.svg"},{"id":"school-backpack","label":"School Backpack","category":"back-to-school","bwPath":"svg-bw/back-to-school/school-backpack.svg","colorPath":"svg-color/back-to-school/school-backpack.svg"},{"id":"school-bus","label":"School Bus","category":"back-to-school","bwPath":"svg-bw/back-to-school/school-bus.svg","colorPath":"svg-color/back-to-school/school-bus.svg"},{"id":"autumn-scarf","label":"Autumn Scarf","category":"autumn-harvest","bwPath":"svg-bw/autumn-harvest/autumn-scarf.svg","colorPath":"svg-color/autumn-harvest/autumn-scarf.svg"},{"id":"autumn-sunflower","label":"Autumn Sunflower","category":"autumn-harvest","bwPath":"svg-bw/autumn-harvest/autumn-sunflower.svg","colorPath":"svg-color/autumn-harvest/autumn-sunflower.svg"},{"id":"barn-owl","label":"Barn Owl","category":"autumn-harvest","bwPath":"svg-bw/autumn-harvest/barn-owl.svg","colorPath":"svg-color/autumn-harvest/barn-owl.svg"},{"id":"busy-squirrel","label":"Busy Squirrel","category":"autumn-harvest","bwPath":"svg-bw/autumn-harvest/busy-squirrel.svg","colorPath":"svg-color/autumn-harvest/busy-squirrel.svg"},{"id":"candy-corn","label":"Candy Corn","category":"autumn-harvest","bwPath":"svg-bw/autumn-harvest/candy-corn.svg","colorPath":"svg-color/autumn-harvest/candy-corn.svg"},{"id":"caramel-apple","label":"Caramel Apple","category":"autumn-harvest","bwPath":"svg-bw/autumn-harvest/caramel-apple.svg","colorPath":"svg-color/autumn-harvest/caramel-apple.svg"},{"id":"cider-mug","label":"Cider Mug","category":"autumn-harvest","bwPath":"svg-bw/autumn-harvest/cider-mug.svg","colorPath":"svg-color/autumn-harvest/cider-mug.svg"},{"id":"cozy-sweater","label":"Cozy Sweater","category":"autumn-harvest","bwPath":"svg-bw/autumn-harvest/cozy-sweater.svg","colorPath":"svg-color/autumn-harvest/cozy-sweater.svg"},{"id":"cute-black-cat","label":"Cute Black Cat","category":"autumn-harvest","bwPath":"svg-bw/autumn-harvest/cute-black-cat.svg","colorPath":"svg-color/autumn-harvest/cute-black-cat.svg"},{"id":"cute-hedgehog","label":"Cute Hedgehog","category":"autumn-harvest","bwPath":"svg-bw/autumn-harvest/cute-hedgehog.svg","colorPath":"svg-color/autumn-harvest/cute-hedgehog.svg"},{"id":"friendly-bat","label":"Friendly Bat","category":"autumn-harvest","bwPath":"svg-bw/autumn-harvest/friendly-bat.svg","colorPath":"svg-color/autumn-harvest/friendly-bat.svg"},{"id":"friendly-scarecrow","label":"Friendly Scarecrow","category":"autumn-harvest","bwPath":"svg-bw/autumn-harvest/friendly-scarecrow.svg","colorPath":"svg-color/autumn-harvest/friendly-scarecrow.svg"},{"id":"glow-lantern","label":"Glow Lantern","category":"autumn-harvest","bwPath":"svg-bw/autumn-harvest/glow-lantern.svg","colorPath":"svg-color/autumn-harvest/glow-lantern.svg"},{"id":"harvest-basket","label":"Harvest Basket","category":"autumn-harvest","bwPath":"svg-bw/autumn-harvest/harvest-basket.svg","colorPath":"svg-color/autumn-harvest/harvest-basket.svg"},{"id":"harvest-corn","label":"Harvest Corn","category":"autumn-harvest","bwPath":"svg-bw/autumn-harvest/harvest-corn.svg","colorPath":"svg-color/autumn-harvest/harvest-corn.svg"},{"id":"harvest-moon","label":"Harvest Moon","category":"autumn-harvest","bwPath":"svg-bw/autumn-harvest/harvest-moon.svg","colorPath":"svg-color/autumn-harvest/harvest-moon.svg"},{"id":"harvest-wreath","label":"Harvest Wreath","category":"autumn-harvest","bwPath":"svg-bw/autumn-harvest/harvest-wreath.svg","colorPath":"svg-color/autumn-harvest/harvest-wreath.svg"},{"id":"candy-cane","label":"Candy Cane","category":"winter-cozy","bwPath":"svg-bw/winter-cozy/candy-cane.svg","colorPath":"svg-color/winter-cozy/candy-cane.svg"},{"id":"cozy-cabin","label":"Cozy Cabin","category":"winter-cozy","bwPath":"svg-bw/winter-cozy/cozy-cabin.svg","colorPath":"svg-color/winter-cozy/cozy-cabin.svg"},{"id":"cozy-stocking","label":"Cozy Stocking","category":"winter-cozy","bwPath":"svg-bw/winter-cozy/cozy-stocking.svg","colorPath":"svg-color/winter-cozy/cozy-stocking.svg"},{"id":"festive-bow","label":"Festive Bow","category":"winter-cozy","bwPath":"svg-bw/winter-cozy/festive-bow.svg","colorPath":"svg-color/winter-cozy/festive-bow.svg"},{"id":"gift-box","label":"Gift Box","category":"winter-cozy","bwPath":"svg-bw/winter-cozy/gift-box.svg","colorPath":"svg-color/winter-cozy/gift-box.svg"},{"id":"gingerbread-person","label":"Gingerbread Person","category":"winter-cozy","bwPath":"svg-bw/winter-cozy/gingerbread-person.svg","colorPath":"svg-color/winter-cozy/gingerbread-person.svg"},{"id":"happy-snowman","label":"Happy Snowman","category":"winter-cozy","bwPath":"svg-bw/winter-cozy/happy-snowman.svg","colorPath":"svg-color/winter-cozy/happy-snowman.svg"},{"id":"hot-cocoa-mug","label":"Hot Cocoa Mug","category":"winter-cozy","bwPath":"svg-bw/winter-cozy/hot-cocoa-mug.svg","colorPath":"svg-color/winter-cozy/hot-cocoa-mug.svg"},{"id":"ice-skate","label":"Ice Skate","category":"winter-cozy","bwPath":"svg-bw/winter-cozy/ice-skate.svg","colorPath":"svg-color/winter-cozy/ice-skate.svg"},{"id":"jingle-bell","label":"Jingle Bell","category":"winter-cozy","bwPath":"svg-bw/winter-cozy/jingle-bell.svg","colorPath":"svg-color/winter-cozy/jingle-bell.svg"},{"id":"knit-beanie","label":"Knit Beanie","category":"winter-cozy","bwPath":"svg-bw/winter-cozy/knit-beanie.svg","colorPath":"svg-color/winter-cozy/knit-beanie.svg"},{"id":"marshmallows","label":"Marshmallows","category":"winter-cozy","bwPath":"svg-bw/winter-cozy/marshmallows.svg","colorPath":"svg-color/winter-cozy/marshmallows.svg"},{"id":"pine-tree","label":"Pine Tree","category":"winter-cozy","bwPath":"svg-bw/winter-cozy/pine-tree.svg","colorPath":"svg-color/winter-cozy/pine-tree.svg"},{"id":"pinecone","label":"Pinecone","category":"winter-cozy","bwPath":"svg-bw/winter-cozy/pinecone.svg","colorPath":"svg-color/winter-cozy/pinecone.svg"},{"id":"polar-bear","label":"Polar Bear","category":"winter-cozy","bwPath":"svg-bw/winter-cozy/polar-bear.svg","colorPath":"svg-color/winter-cozy/polar-bear.svg"},{"id":"snow-boot","label":"Snow Boot","category":"winter-cozy","bwPath":"svg-bw/winter-cozy/snow-boot.svg","colorPath":"svg-color/winter-cozy/snow-boot.svg"},{"id":"snow-igloo","label":"Snow Igloo","category":"winter-cozy","bwPath":"svg-bw/winter-cozy/snow-igloo.svg","colorPath":"svg-color/winter-cozy/snow-igloo.svg"},{"id":"acorn-nut","label":"Acorn Nut","category":"earth-science","bwPath":"svg-bw/earth-science/acorn-nut.svg","colorPath":"svg-color/earth-science/acorn-nut.svg"},{"id":"apple-core","label":"Apple Core","category":"earth-science","bwPath":"svg-bw/earth-science/apple-core.svg","colorPath":"svg-color/earth-science/apple-core.svg"},{"id":"bicycle","label":"Bicycle","category":"earth-science","bwPath":"svg-bw/earth-science/bicycle.svg","colorPath":"svg-color/earth-science/bicycle.svg"},{"id":"bright-sun","label":"Bright Sun","category":"earth-science","bwPath":"svg-bw/earth-science/bright-sun.svg","colorPath":"svg-color/earth-science/bright-sun.svg"},{"id":"cloth-tote","label":"Cloth Tote","category":"earth-science","bwPath":"svg-bw/earth-science/cloth-tote.svg","colorPath":"svg-color/earth-science/cloth-tote.svg"},{"id":"compost-bin","label":"Compost Bin","category":"earth-science","bwPath":"svg-bw/earth-science/compost-bin.svg","colorPath":"svg-color/earth-science/compost-bin.svg"},{"id":"earth-heart","label":"Earth Heart","category":"earth-science","bwPath":"svg-bw/earth-science/earth-heart.svg","colorPath":"svg-color/earth-science/earth-heart.svg"},{"id":"garden-ladybug","label":"Garden Ladybug","category":"earth-science","bwPath":"svg-bw/earth-science/garden-ladybug.svg","colorPath":"svg-color/earth-science/garden-ladybug.svg"},{"id":"green-leaf","label":"Green Leaf","category":"earth-science","bwPath":"svg-bw/earth-science/green-leaf.svg","colorPath":"svg-color/earth-science/green-leaf.svg"},{"id":"happy-earth","label":"Happy Earth","category":"earth-science","bwPath":"svg-bw/earth-science/happy-earth.svg","colorPath":"svg-color/earth-science/happy-earth.svg"},{"id":"honey-bee","label":"Honey Bee","category":"earth-science","bwPath":"svg-bw/earth-science/honey-bee.svg","colorPath":"svg-color/earth-science/honey-bee.svg"},{"id":"monarch-butterfly","label":"Monarch Butterfly","category":"earth-science","bwPath":"svg-bw/earth-science/monarch-butterfly.svg","colorPath":"svg-color/earth-science/monarch-butterfly.svg"},{"id":"nature-book","label":"Nature Book","category":"earth-science","bwPath":"svg-bw/earth-science/nature-book.svg","colorPath":"svg-color/earth-science/nature-book.svg"},{"id":"oak-tree","label":"Oak Tree","category":"earth-science","bwPath":"svg-bw/earth-science/oak-tree.svg","colorPath":"svg-color/earth-science/oak-tree.svg"},{"id":"paper-stack","label":"Paper Stack","category":"earth-science","bwPath":"svg-bw/earth-science/paper-stack.svg","colorPath":"svg-color/earth-science/paper-stack.svg"},{"id":"rain-cloud","label":"Rain Cloud","category":"earth-science","bwPath":"svg-bw/earth-science/rain-cloud.svg","colorPath":"svg-color/earth-science/rain-cloud.svg"},{"id":"recycle-bin","label":"Recycle Bin","category":"earth-science","bwPath":"svg-bw/earth-science/recycle-bin.svg","colorPath":"svg-color/earth-science/recycle-bin.svg"},{"id":"baby-lamb","label":"Baby Lamb","category":"spring-garden","bwPath":"svg-bw/spring-garden/baby-lamb.svg","colorPath":"svg-color/spring-garden/baby-lamb.svg"},{"id":"birdhouse","label":"Birdhouse","category":"spring-garden","bwPath":"svg-bw/spring-garden/birdhouse.svg","colorPath":"svg-color/spring-garden/birdhouse.svg"},{"id":"bunny-cookie","label":"Bunny Cookie","category":"spring-garden","bwPath":"svg-bw/spring-garden/bunny-cookie.svg","colorPath":"svg-color/spring-garden/bunny-cookie.svg"},{"id":"bunny-ears","label":"Bunny Ears","category":"spring-garden","bwPath":"svg-bw/spring-garden/bunny-ears.svg","colorPath":"svg-color/spring-garden/bunny-ears.svg"},{"id":"busy-bee","label":"Busy Bee","category":"spring-garden","bwPath":"svg-bw/spring-garden/busy-bee.svg","colorPath":"svg-color/spring-garden/busy-bee.svg"},{"id":"crunchy-carrot","label":"Crunchy Carrot","category":"spring-garden","bwPath":"svg-bw/spring-garden/crunchy-carrot.svg","colorPath":"svg-color/spring-garden/crunchy-carrot.svg"},{"id":"easter-basket","label":"Easter Basket","category":"spring-garden","bwPath":"svg-bw/spring-garden/easter-basket.svg","colorPath":"svg-color/spring-garden/easter-basket.svg"},{"id":"easter-bunny","label":"Easter Bunny","category":"spring-garden","bwPath":"svg-bw/spring-garden/easter-bunny.svg","colorPath":"svg-color/spring-garden/easter-bunny.svg"},{"id":"flower-crown","label":"Flower Crown","category":"spring-garden","bwPath":"svg-bw/spring-garden/flower-crown.svg","colorPath":"svg-color/spring-garden/flower-crown.svg"},{"id":"green-sprout","label":"Green Sprout","category":"spring-garden","bwPath":"svg-bw/spring-garden/green-sprout.svg","colorPath":"svg-color/spring-garden/green-sprout.svg"},{"id":"jelly-beans","label":"Jelly Beans","category":"spring-garden","bwPath":"svg-bw/spring-garden/jelly-beans.svg","colorPath":"svg-color/spring-garden/jelly-beans.svg"},{"id":"painted-egg","label":"Painted Egg","category":"spring-garden","bwPath":"svg-bw/spring-garden/painted-egg.svg","colorPath":"svg-color/spring-garden/painted-egg.svg"},{"id":"pastel-rainbow","label":"Pastel Rainbow","category":"spring-garden","bwPath":"svg-bw/spring-garden/pastel-rainbow.svg","colorPath":"svg-color/spring-garden/pastel-rainbow.svg"},{"id":"picnic-blanket","label":"Picnic Blanket","category":"spring-garden","bwPath":"svg-bw/spring-garden/picnic-blanket.svg","colorPath":"svg-color/spring-garden/picnic-blanket.svg"},{"id":"polka-dot-egg","label":"Polka Dot Egg","category":"spring-garden","bwPath":"svg-bw/spring-garden/polka-dot-egg.svg","colorPath":"svg-color/spring-garden/polka-dot-egg.svg"},{"id":"rain-boots","label":"Rain Boots","category":"spring-garden","bwPath":"svg-bw/spring-garden/rain-boots.svg","colorPath":"svg-color/spring-garden/rain-boots.svg"},{"id":"celtic-harp","label":"Celtic Harp","category":"discovery-hunt","bwPath":"svg-bw/discovery-hunt/celtic-harp.svg","colorPath":"svg-color/discovery-hunt/celtic-harp.svg"},{"id":"clover-cookie","label":"Clover Cookie","category":"discovery-hunt","bwPath":"svg-bw/discovery-hunt/clover-cookie.svg","colorPath":"svg-color/discovery-hunt/clover-cookie.svg"},{"id":"clover-jar","label":"Clover Jar","category":"discovery-hunt","bwPath":"svg-bw/discovery-hunt/clover-jar.svg","colorPath":"svg-color/discovery-hunt/clover-jar.svg"},{"id":"clover-medal","label":"Clover Medal","category":"discovery-hunt","bwPath":"svg-bw/discovery-hunt/clover-medal.svg","colorPath":"svg-color/discovery-hunt/clover-medal.svg"},{"id":"compass-rose","label":"Compass Rose","category":"discovery-hunt","bwPath":"svg-bw/discovery-hunt/compass-rose.svg","colorPath":"svg-color/discovery-hunt/compass-rose.svg"},{"id":"emerald-gem","label":"Emerald Gem","category":"discovery-hunt","bwPath":"svg-bw/discovery-hunt/emerald-gem.svg","colorPath":"svg-color/discovery-hunt/emerald-gem.svg"},{"id":"forest-mushroom","label":"Forest Mushroom","category":"discovery-hunt","bwPath":"svg-bw/discovery-hunt/forest-mushroom.svg","colorPath":"svg-color/discovery-hunt/forest-mushroom.svg"},{"id":"four-leaf-clover","label":"Four Leaf Clover","category":"discovery-hunt","bwPath":"svg-bw/discovery-hunt/four-leaf-clover.svg","colorPath":"svg-color/discovery-hunt/four-leaf-clover.svg"},{"id":"gold-coin","label":"Gold Coin","category":"discovery-hunt","bwPath":"svg-bw/discovery-hunt/gold-coin.svg","colorPath":"svg-color/discovery-hunt/gold-coin.svg"},{"id":"gold-crown","label":"Gold Crown","category":"discovery-hunt","bwPath":"svg-bw/discovery-hunt/gold-crown.svg","colorPath":"svg-color/discovery-hunt/gold-crown.svg"},{"id":"gold-key","label":"Gold Key","category":"discovery-hunt","bwPath":"svg-bw/discovery-hunt/gold-key.svg","colorPath":"svg-color/discovery-hunt/gold-key.svg"},{"id":"green-balloon","label":"Green Balloon","category":"discovery-hunt","bwPath":"svg-bw/discovery-hunt/green-balloon.svg","colorPath":"svg-color/discovery-hunt/green-balloon.svg"},{"id":"green-bow-tie","label":"Green Bow Tie","category":"discovery-hunt","bwPath":"svg-bw/discovery-hunt/green-bow-tie.svg","colorPath":"svg-color/discovery-hunt/green-bow-tie.svg"},{"id":"green-fiddle","label":"Green Fiddle","category":"discovery-hunt","bwPath":"svg-bw/discovery-hunt/green-fiddle.svg","colorPath":"svg-color/discovery-hunt/green-fiddle.svg"},{"id":"green-glasses","label":"Green Glasses","category":"discovery-hunt","bwPath":"svg-bw/discovery-hunt/green-glasses.svg","colorPath":"svg-color/discovery-hunt/green-glasses.svg"},{"id":"green-pencil","label":"Green Pencil","category":"discovery-hunt","bwPath":"svg-bw/discovery-hunt/green-pencil.svg","colorPath":"svg-color/discovery-hunt/green-pencil.svg"}];
+    const root = document.getElementById("sheetsRoot");
+    const modeSelect = document.getElementById("modeSelect");
+    const catSelect = document.getElementById("catSelect");
+    const labelsToggle = document.getElementById("labelsToggle");
+    const cutToggle = document.getElementById("cutToggle");
+    const statusText = document.getElementById("statusText");
+
+    function render() {
+      const mode = modeSelect.value;
+      const cat = catSelect.value;
+      const showLabels = labelsToggle.checked;
+      const showCut = cutToggle.checked;
+
+      const list = cat === "all" ? ICONS : ICONS.filter((i) => i.category === cat);
+      const pages = Math.ceil(list.length / 9);
+      statusText.textContent = "Showing " + list.length + " flashcards (" + pages + " US Letter " + (pages === 1 ? "page" : "pages") + ")";
+
+      root.className = showLabels ? "" : "hide-labels";
+      root.innerHTML = "";
+
+      for (let p = 0; p < list.length; p += 9) {
+        const sheet = document.createElement("section");
+        sheet.className = "sheet";
+        const slice = list.slice(p, p + 9);
+        for (const icon of slice) {
+          const card = document.createElement("div");
+          card.className = showCut ? "card" : "card no-cut";
+          const img = document.createElement("img");
+          img.src = "../" + (mode === "bw" ? icon.bwPath : icon.colorPath);
+          img.alt = icon.label;
+          const lbl = document.createElement("div");
+          lbl.className = "card-label";
+          lbl.textContent = icon.label;
+          const catEl = document.createElement("div");
+          catEl.className = "card-cat";
+          catEl.textContent = icon.category.replace(/-/g, " ");
+          card.appendChild(img);
+          card.appendChild(lbl);
+          card.appendChild(catEl);
+          sheet.appendChild(card);
+        }
+        root.appendChild(sheet);
+      }
+    }
+
+    modeSelect.addEventListener("change", render);
+    catSelect.addEventListener("change", render);
+    labelsToggle.addEventListener("change", render);
+    cutToggle.addEventListener("change", render);
+    render();
+  </script>
+</body>
+</html>

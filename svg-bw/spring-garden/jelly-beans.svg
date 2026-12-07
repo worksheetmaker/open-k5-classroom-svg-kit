@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+<rect width="128" height="128" fill="#FFFFFF"/>
+<path d="M 26,46 C 26,34 58,34 58,46 C 58,56 46,56 42,52 C 38,56 26,56 26,46 Z" transform="rotate(-24 42 46)" fill="#FFFFFF" stroke="#141518" stroke-width="3.0"/>
+<path d="M 64,44 C 64,32 96,32 96,44 C 96,54 84,54 80,50 C 76,54 64,54 64,44 Z" transform="rotate(22 80 44)" fill="#FFFFFF" stroke="#141518" stroke-width="3.0"/>
+<path d="M 44,68 C 44,56 76,56 76,68 C 76,78 64,78 60,74 C 56,78 44,78 44,68 Z" transform="rotate(-12 60 68)" fill="#FFFFFF" stroke="#141518" stroke-width="3.0"/>
+<path d="M 22,86 C 22,74 54,74 54,86 C 54,96 42,96 38,92 C 34,96 22,96 22,86 Z" transform="rotate(18 38 86)" fill="#FFFFFF" stroke="#141518" stroke-width="3.0"/>
+<path d="M 68,84 C 68,72 100,72 100,84 C 100,94 88,94 84,90 C 80,94 68,94 68,84 Z" transform="rotate(-20 84 84)" fill="#FFFFFF" stroke="#141518" stroke-width="3.0"/>
+</svg>
