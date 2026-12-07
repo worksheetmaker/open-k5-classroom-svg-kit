@@ -44,6 +44,17 @@ for (const icon of catalog.icons) {
   checkSvg(icon.colorPath);
 }
 
+// Verify printable sample PDF exists and has valid %PDF- header
+const samplePdfPath = path.join(ROOT, "samples", "back-to-school-ink-saver-flashcards-sample.pdf");
+if (!fs.existsSync(samplePdfPath)) {
+  errors.push("Missing samples/back-to-school-ink-saver-flashcards-sample.pdf");
+} else {
+  const head = fs.readFileSync(samplePdfPath).subarray(0, 5).toString("ascii");
+  if (head !== "%PDF-") {
+    errors.push(`Invalid PDF magic header in sample PDF: ${head}`);
+  }
+}
+
 // Verify printable flashcard template exists and includes all 100 icons
 const flashcardPath = path.join(ROOT, "examples", "printable-flashcard-grid.html");
 if (!fs.existsSync(flashcardPath)) {

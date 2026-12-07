@@ -8,7 +8,8 @@ A free, copyright-free, **MIT-licensed** pure-vector SVG icon kit (**100 unique 
 
 1. **Ink-Saver B&W (`svg-bw/`)** — High-contrast monochrome line art engineered for school photocopiers, monochrome laser printers, US Letter handouts, and student coloring pages (zero muddy gray shading, zero heavy black ink blocks).
 2. **Classroom Color (`svg-color/`)** — Friendly flat-vector illustrations for digital slides, flashcards, interactive classroom apps, and color handouts.
-3. **1-Click Printable Flashcard Sheet ([`examples/printable-flashcard-grid.html`](examples/printable-flashcard-grid.html))** — Zero-dependency offline HTML sheet! Download or clone this repo, double-click `examples/printable-flashcard-grid.html` in any browser, toggle **Ink-Saver B&W / Color** + classroom theme + cut lines, and press **`Cmd/Ctrl + P`** to print US Letter 3×3 flashcards immediately.
+3. **1-Click Printable Sample PDF ([`samples/back-to-school-ink-saver-flashcards-sample.pdf`](samples/back-to-school-ink-saver-flashcards-sample.pdf))** — Ready-to-print **2-page US Letter 3×3 Ink-Saver B&W flashcard PDF (172 KB pure vector)** built directly from this kit — zero login, zero watermarks, prints razor-sharp on school photocopiers.
+4. **Customizable Offline Flashcard Grid ([`examples/printable-flashcard-grid.html`](examples/printable-flashcard-grid.html))** — Zero-dependency offline HTML sheet! Download or clone this repo, double-click `examples/printable-flashcard-grid.html` in any browser, toggle **Ink-Saver B&W / Color** + classroom theme + cut lines, and press **`Cmd/Ctrl + P`** to print US Letter 3×3 flashcards immediately.
 
 - **Want ready-to-print US Letter PDFs without coding?** Generate free, zero-login, watermark-free classroom worksheets, bingo cards, scavenger hunts, and puzzles at **[WorksheetMaker.app](https://worksheetmaker.app)**:
   - [Printable Classroom Bingo Cards (30 Unique Cards)](https://worksheetmaker.app/printable-bingo-cards)
@@ -176,12 +177,15 @@ School toner budgets and classroom copiers punish icons with gradients, thin hai
 
 ## Quick Usage for Teachers & Developers
 
-### 1. 1-Click Offline US Letter Flashcard Printer (Zero Coding Required)
+### 1. 1-Click Printable Sample PDF (2-Page US Letter 3×3 Flashcards, 172 KB Pure Vector B&W)
+- **Direct Download / Preview**: [`samples/back-to-school-ink-saver-flashcards-sample.pdf`](samples/back-to-school-ink-saver-flashcards-sample.pdf) — open directly in GitHub or print on US Letter paper at 100% scale with zero gray toner bleed.
+
+### 2. Offline US Letter Flashcard Grid Generator (All 100 Icons, Zero Coding)
 1. Download this repository ZIP (`Code → Download ZIP`) and unzip it.
 2. Double-click [`examples/printable-flashcard-grid.html`](examples/printable-flashcard-grid.html) to open it in Chrome, Safari, Edge, or Firefox.
 3. Pick **Ink-Saver B&W** or **Color**, choose any of the 6 themes (or All 100 icons), toggle dotted scissor cut-lines, and press **`Cmd/Ctrl + P`** (US Letter, 9 cards per page).
 
-### 2. Machine-Readable Catalog (`catalog.json` & `catalog.csv`)
+### 3. Machine-Readable Catalog (`catalog.json` & `catalog.csv`)
 - [`catalog.json`](catalog.json) — Structured metadata (`id`, `label`, `category`, `bwPath`, `colorPath`, byte sizes, MIT license)
 - [`catalog.csv`](catalog.csv) — Spreadsheet-ready icon index; import directly into Google Sheets:
 
@@ -189,7 +193,7 @@ School toner budgets and classroom copiers punish icons with gradients, thin hai
 =IMPORTDATA("https://raw.githubusercontent.com/worksheetmaker/open-k5-classroom-svg-kit/main/catalog.csv")
 ```
 
-### 3. Embed Directly in HTML / React / Educational Web Apps
+### 4. Embed Directly in HTML / React / Educational Web Apps
 ```html
 <!-- Ink-Saver B&W printable handout icon -->
 <img
