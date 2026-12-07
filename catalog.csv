@@ -1,0 +1,49 @@
+id,label,category,bw_path,color_path,bw_bytes,color_bytes,license
+book-stack,"Book Stack",back-to-school,svg-bw/back-to-school/book-stack.svg,svg-color/back-to-school/book-stack.svg,760,712,MIT
+chalkboard,"Chalkboard",back-to-school,svg-bw/back-to-school/chalkboard.svg,svg-color/back-to-school/chalkboard.svg,770,722,MIT
+classroom-globe,"Classroom Globe",back-to-school,svg-bw/back-to-school/classroom-globe.svg,svg-color/back-to-school/classroom-globe.svg,734,686,MIT
+crayon-box,"Crayon Box",back-to-school,svg-bw/back-to-school/crayon-box.svg,svg-color/back-to-school/crayon-box.svg,861,813,MIT
+glue-stick,"Glue Stick",back-to-school,svg-bw/back-to-school/glue-stick.svg,svg-color/back-to-school/glue-stick.svg,781,733,MIT
+gold-trophy,"Gold Trophy",back-to-school,svg-bw/back-to-school/gold-trophy.svg,svg-color/back-to-school/gold-trophy.svg,873,825,MIT
+lunchbox,"Lunchbox",back-to-school,svg-bw/back-to-school/lunchbox.svg,svg-color/back-to-school/lunchbox.svg,669,621,MIT
+paint-brush,"Paint Brush",back-to-school,svg-bw/back-to-school/paint-brush.svg,svg-color/back-to-school/paint-brush.svg,587,539,MIT
+autumn-scarf,"Autumn Scarf",autumn-harvest,svg-bw/autumn-harvest/autumn-scarf.svg,svg-color/autumn-harvest/autumn-scarf.svg,976,928,MIT
+autumn-sunflower,"Autumn Sunflower",autumn-harvest,svg-bw/autumn-harvest/autumn-sunflower.svg,svg-color/autumn-harvest/autumn-sunflower.svg,2363,2315,MIT
+barn-owl,"Barn Owl",autumn-harvest,svg-bw/autumn-harvest/barn-owl.svg,svg-color/autumn-harvest/barn-owl.svg,847,799,MIT
+busy-squirrel,"Busy Squirrel",autumn-harvest,svg-bw/autumn-harvest/busy-squirrel.svg,svg-color/autumn-harvest/busy-squirrel.svg,800,752,MIT
+caramel-apple,"Caramel Apple",autumn-harvest,svg-bw/autumn-harvest/caramel-apple.svg,svg-color/autumn-harvest/caramel-apple.svg,581,533,MIT
+cozy-sweater,"Cozy Sweater",autumn-harvest,svg-bw/autumn-harvest/cozy-sweater.svg,svg-color/autumn-harvest/cozy-sweater.svg,649,601,MIT
+cute-hedgehog,"Cute Hedgehog",autumn-harvest,svg-bw/autumn-harvest/cute-hedgehog.svg,svg-color/autumn-harvest/cute-hedgehog.svg,810,762,MIT
+friendly-scarecrow,"Friendly Scarecrow",autumn-harvest,svg-bw/autumn-harvest/friendly-scarecrow.svg,svg-color/autumn-harvest/friendly-scarecrow.svg,946,898,MIT
+cozy-cabin,"Cozy Cabin",winter-cozy,svg-bw/winter-cozy/cozy-cabin.svg,svg-color/winter-cozy/cozy-cabin.svg,1260,1212,MIT
+gift-box,"Gift Box",winter-cozy,svg-bw/winter-cozy/gift-box.svg,svg-color/winter-cozy/gift-box.svg,985,937,MIT
+gingerbread-person,"Gingerbread Person",winter-cozy,svg-bw/winter-cozy/gingerbread-person.svg,svg-color/winter-cozy/gingerbread-person.svg,1068,1020,MIT
+happy-snowman,"Happy Snowman",winter-cozy,svg-bw/winter-cozy/happy-snowman.svg,svg-color/winter-cozy/happy-snowman.svg,1806,1758,MIT
+hot-cocoa-mug,"Hot Cocoa Mug",winter-cozy,svg-bw/winter-cozy/hot-cocoa-mug.svg,svg-color/winter-cozy/hot-cocoa-mug.svg,1146,1098,MIT
+ice-skate,"Ice Skate",winter-cozy,svg-bw/winter-cozy/ice-skate.svg,svg-color/winter-cozy/ice-skate.svg,981,933,MIT
+knit-beanie,"Knit Beanie",winter-cozy,svg-bw/winter-cozy/knit-beanie.svg,svg-color/winter-cozy/knit-beanie.svg,964,916,MIT
+marshmallows,"Marshmallows",winter-cozy,svg-bw/winter-cozy/marshmallows.svg,svg-color/winter-cozy/marshmallows.svg,1566,1518,MIT
+acorn-nut,"Acorn Nut",earth-science,svg-bw/earth-science/acorn-nut.svg,svg-color/earth-science/acorn-nut.svg,714,666,MIT
+bicycle,"Bicycle",earth-science,svg-bw/earth-science/bicycle.svg,svg-color/earth-science/bicycle.svg,1067,1019,MIT
+bright-sun,"Bright Sun",earth-science,svg-bw/earth-science/bright-sun.svg,svg-color/earth-science/bright-sun.svg,1782,1734,MIT
+compost-bin,"Compost Bin",earth-science,svg-bw/earth-science/compost-bin.svg,svg-color/earth-science/compost-bin.svg,730,682,MIT
+garden-ladybug,"Garden Ladybug",earth-science,svg-bw/earth-science/garden-ladybug.svg,svg-color/earth-science/garden-ladybug.svg,823,775,MIT
+happy-earth,"Happy Earth",earth-science,svg-bw/earth-science/happy-earth.svg,svg-color/earth-science/happy-earth.svg,848,800,MIT
+honey-bee,"Honey Bee",earth-science,svg-bw/earth-science/honey-bee.svg,svg-color/earth-science/honey-bee.svg,826,778,MIT
+monarch-butterfly,"Monarch Butterfly",earth-science,svg-bw/earth-science/monarch-butterfly.svg,svg-color/earth-science/monarch-butterfly.svg,1128,1080,MIT
+baby-lamb,"Baby Lamb",spring-garden,svg-bw/spring-garden/baby-lamb.svg,svg-color/spring-garden/baby-lamb.svg,1766,1718,MIT
+birdhouse,"Birdhouse",spring-garden,svg-bw/spring-garden/birdhouse.svg,svg-color/spring-garden/birdhouse.svg,695,647,MIT
+busy-bee,"Busy Bee",spring-garden,svg-bw/spring-garden/busy-bee.svg,svg-color/spring-garden/busy-bee.svg,939,891,MIT
+crunchy-carrot,"Crunchy Carrot",spring-garden,svg-bw/spring-garden/crunchy-carrot.svg,svg-color/spring-garden/crunchy-carrot.svg,654,606,MIT
+flower-crown,"Flower Crown",spring-garden,svg-bw/spring-garden/flower-crown.svg,svg-color/spring-garden/flower-crown.svg,5640,5592,MIT
+green-sprout,"Green Sprout",spring-garden,svg-bw/spring-garden/green-sprout.svg,svg-color/spring-garden/green-sprout.svg,637,589,MIT
+painted-egg,"Painted Egg",spring-garden,svg-bw/spring-garden/painted-egg.svg,svg-color/spring-garden/painted-egg.svg,932,884,MIT
+easter-basket,"Easter Basket",spring-garden,svg-bw/spring-garden/easter-basket.svg,svg-color/spring-garden/easter-basket.svg,1077,1029,MIT
+compass-rose,"Compass Rose",discovery-hunt,svg-bw/discovery-hunt/compass-rose.svg,svg-color/discovery-hunt/compass-rose.svg,704,656,MIT
+emerald-gem,"Emerald Gem",discovery-hunt,svg-bw/discovery-hunt/emerald-gem.svg,svg-color/discovery-hunt/emerald-gem.svg,667,619,MIT
+forest-mushroom,"Forest Mushroom",discovery-hunt,svg-bw/discovery-hunt/forest-mushroom.svg,svg-color/discovery-hunt/forest-mushroom.svg,686,638,MIT
+four-leaf-clover,"Four Leaf Clover",discovery-hunt,svg-bw/discovery-hunt/four-leaf-clover.svg,svg-color/discovery-hunt/four-leaf-clover.svg,747,699,MIT
+gold-coin,"Gold Coin",discovery-hunt,svg-bw/discovery-hunt/gold-coin.svg,svg-color/discovery-hunt/gold-coin.svg,761,713,MIT
+gold-crown,"Gold Crown",discovery-hunt,svg-bw/discovery-hunt/gold-crown.svg,svg-color/discovery-hunt/gold-crown.svg,706,658,MIT
+gold-key,"Gold Key",discovery-hunt,svg-bw/discovery-hunt/gold-key.svg,svg-color/discovery-hunt/gold-key.svg,688,640,MIT
+green-balloon,"Green Balloon",discovery-hunt,svg-bw/discovery-hunt/green-balloon.svg,svg-color/discovery-hunt/green-balloon.svg,616,568,MIT

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+<rect width="128" height="128" fill="#FFFFFF"/>
+<line x1="96.0" y1="64.0" x2="110.0" y2="64.0" stroke="#141518" stroke-width="3.6" stroke-linecap="round"/>
+<line x1="91.7" y1="80.0" x2="103.8" y2="87.0" stroke="#141518" stroke-width="3.6" stroke-linecap="round"/>
+<line x1="80.0" y1="91.7" x2="87.0" y2="103.8" stroke="#141518" stroke-width="3.6" stroke-linecap="round"/>
+<line x1="64.0" y1="96.0" x2="64.0" y2="110.0" stroke="#141518" stroke-width="3.6" stroke-linecap="round"/>
+<line x1="48.0" y1="91.7" x2="41.0" y2="103.8" stroke="#141518" stroke-width="3.6" stroke-linecap="round"/>
+<line x1="36.3" y1="80.0" x2="24.2" y2="87.0" stroke="#141518" stroke-width="3.6" stroke-linecap="round"/>
+<line x1="32.0" y1="64.0" x2="18.0" y2="64.0" stroke="#141518" stroke-width="3.6" stroke-linecap="round"/>
+<line x1="36.3" y1="48.0" x2="24.2" y2="41.0" stroke="#141518" stroke-width="3.6" stroke-linecap="round"/>
+<line x1="48.0" y1="36.3" x2="41.0" y2="24.2" stroke="#141518" stroke-width="3.6" stroke-linecap="round"/>
+<line x1="64.0" y1="32.0" x2="64.0" y2="18.0" stroke="#141518" stroke-width="3.6" stroke-linecap="round"/>
+<line x1="80.0" y1="36.3" x2="87.0" y2="24.2" stroke="#141518" stroke-width="3.6" stroke-linecap="round"/>
+<line x1="91.7" y1="48.0" x2="103.8" y2="41.0" stroke="#141518" stroke-width="3.6" stroke-linecap="round"/>
+        <circle cx="64" cy="64" r="26" fill="#FFFFFF" stroke="#141518" stroke-width="3.4"/>
+        <circle cx="56" cy="60" r="3.2" fill="#141518"/><circle cx="72" cy="60" r="3.2" fill="#141518"/>
+        <path d="M 57,69 Q 64,75 71,69" fill="none" stroke="#141518" stroke-width="2.6" stroke-linecap="round"/>
+</svg>

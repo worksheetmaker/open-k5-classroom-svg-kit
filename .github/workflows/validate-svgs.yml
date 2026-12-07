@@ -1,0 +1,22 @@
+name: Validate SVG Kit & Visual Gallery
+
+on:
+  push:
+    branches: ["main"]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Validate all 96 SVGs, catalog parity & README image links
+        run: node scripts/validate-svgs.mjs

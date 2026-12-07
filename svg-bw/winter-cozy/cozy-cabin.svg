@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+<rect width="128" height="128" fill="#FFFFFF"/>
+<rect x="26" y="54" width="76" height="50" rx="4" fill="#FFFFFF" stroke="#141518" stroke-width="3.4"/>
+        <path d="M 26,68 H 102 M 26,82 H 102 M 26,96 H 102" stroke="#141518" stroke-width="2.2"/>
+        <polygon points="16,58 64,22 112,58" fill="#FFFFFF" stroke="#141518" stroke-width="3.4" stroke-linejoin="round"/>
+        <path d="M 14,56 L 64,18 L 114,56 L 106,62 L 64,30 L 22,62 Z" fill="#FFFFFF" stroke="#141518" stroke-width="3.2" stroke-linejoin="round"/>
+        <rect x="54" y="72" width="20" height="32" rx="3" fill="#FFFFFF" stroke="#141518" stroke-width="3.0"/>
+        <circle cx="69" cy="88" r="2.2" fill="#141518"/>
+        <rect x="34" y="66" width="14" height="14" rx="2" fill="#FFFFFF" stroke="#141518" stroke-width="2.6"/>
+        <rect x="80" y="66" width="14" height="14" rx="2" fill="#FFFFFF" stroke="#141518" stroke-width="2.6"/>
+        <path d="M 41,66 V 80 M 34,73 H 48 M 87,66 V 80 M 80,73 H 94" stroke="#141518" stroke-width="2.0"/>
+        <line x1="14" y1="104" x2="114" y2="104" stroke="#141518" stroke-width="3.4" stroke-linecap="round"/>
+</svg>

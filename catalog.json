@@ -1,0 +1,569 @@
+{
+  "name": "open-k5-classroom-svg-kit",
+  "version": "1.0.0",
+  "license": "MIT",
+  "totalIcons": 48,
+  "totalSvgFiles": 96,
+  "categories": [
+    {
+      "slug": "back-to-school",
+      "title": "Back to School & Classroom Essentials",
+      "count": 8
+    },
+    {
+      "slug": "autumn-harvest",
+      "title": "Autumn & Harvest Nature",
+      "count": 8
+    },
+    {
+      "slug": "winter-cozy",
+      "title": "Winter & Cozy Seasons",
+      "count": 8
+    },
+    {
+      "slug": "earth-science",
+      "title": "Earth Day, Ecology & Science",
+      "count": 8
+    },
+    {
+      "slug": "spring-garden",
+      "title": "Spring Garden & Critters",
+      "count": 8
+    },
+    {
+      "slug": "discovery-hunt",
+      "title": "Classroom Discovery & Scavenger Hunt",
+      "count": 8
+    }
+  ],
+  "icons": [
+    {
+      "id": "book-stack",
+      "label": "Book Stack",
+      "category": "back-to-school",
+      "categoryTitle": "Back to School & Classroom Essentials",
+      "bwPath": "svg-bw/back-to-school/book-stack.svg",
+      "colorPath": "svg-color/back-to-school/book-stack.svg",
+      "bwBytes": 760,
+      "colorBytes": 712,
+      "license": "MIT"
+    },
+    {
+      "id": "chalkboard",
+      "label": "Chalkboard",
+      "category": "back-to-school",
+      "categoryTitle": "Back to School & Classroom Essentials",
+      "bwPath": "svg-bw/back-to-school/chalkboard.svg",
+      "colorPath": "svg-color/back-to-school/chalkboard.svg",
+      "bwBytes": 770,
+      "colorBytes": 722,
+      "license": "MIT"
+    },
+    {
+      "id": "classroom-globe",
+      "label": "Classroom Globe",
+      "category": "back-to-school",
+      "categoryTitle": "Back to School & Classroom Essentials",
+      "bwPath": "svg-bw/back-to-school/classroom-globe.svg",
+      "colorPath": "svg-color/back-to-school/classroom-globe.svg",
+      "bwBytes": 734,
+      "colorBytes": 686,
+      "license": "MIT"
+    },
+    {
+      "id": "crayon-box",
+      "label": "Crayon Box",
+      "category": "back-to-school",
+      "categoryTitle": "Back to School & Classroom Essentials",
+      "bwPath": "svg-bw/back-to-school/crayon-box.svg",
+      "colorPath": "svg-color/back-to-school/crayon-box.svg",
+      "bwBytes": 861,
+      "colorBytes": 813,
+      "license": "MIT"
+    },
+    {
+      "id": "glue-stick",
+      "label": "Glue Stick",
+      "category": "back-to-school",
+      "categoryTitle": "Back to School & Classroom Essentials",
+      "bwPath": "svg-bw/back-to-school/glue-stick.svg",
+      "colorPath": "svg-color/back-to-school/glue-stick.svg",
+      "bwBytes": 781,
+      "colorBytes": 733,
+      "license": "MIT"
+    },
+    {
+      "id": "gold-trophy",
+      "label": "Gold Trophy",
+      "category": "back-to-school",
+      "categoryTitle": "Back to School & Classroom Essentials",
+      "bwPath": "svg-bw/back-to-school/gold-trophy.svg",
+      "colorPath": "svg-color/back-to-school/gold-trophy.svg",
+      "bwBytes": 873,
+      "colorBytes": 825,
+      "license": "MIT"
+    },
+    {
+      "id": "lunchbox",
+      "label": "Lunchbox",
+      "category": "back-to-school",
+      "categoryTitle": "Back to School & Classroom Essentials",
+      "bwPath": "svg-bw/back-to-school/lunchbox.svg",
+      "colorPath": "svg-color/back-to-school/lunchbox.svg",
+      "bwBytes": 669,
+      "colorBytes": 621,
+      "license": "MIT"
+    },
+    {
+      "id": "paint-brush",
+      "label": "Paint Brush",
+      "category": "back-to-school",
+      "categoryTitle": "Back to School & Classroom Essentials",
+      "bwPath": "svg-bw/back-to-school/paint-brush.svg",
+      "colorPath": "svg-color/back-to-school/paint-brush.svg",
+      "bwBytes": 587,
+      "colorBytes": 539,
+      "license": "MIT"
+    },
+    {
+      "id": "autumn-scarf",
+      "label": "Autumn Scarf",
+      "category": "autumn-harvest",
+      "categoryTitle": "Autumn & Harvest Nature",
+      "bwPath": "svg-bw/autumn-harvest/autumn-scarf.svg",
+      "colorPath": "svg-color/autumn-harvest/autumn-scarf.svg",
+      "bwBytes": 976,
+      "colorBytes": 928,
+      "license": "MIT"
+    },
+    {
+      "id": "autumn-sunflower",
+      "label": "Autumn Sunflower",
+      "category": "autumn-harvest",
+      "categoryTitle": "Autumn & Harvest Nature",
+      "bwPath": "svg-bw/autumn-harvest/autumn-sunflower.svg",
+      "colorPath": "svg-color/autumn-harvest/autumn-sunflower.svg",
+      "bwBytes": 2363,
+      "colorBytes": 2315,
+      "license": "MIT"
+    },
+    {
+      "id": "barn-owl",
+      "label": "Barn Owl",
+      "category": "autumn-harvest",
+      "categoryTitle": "Autumn & Harvest Nature",
+      "bwPath": "svg-bw/autumn-harvest/barn-owl.svg",
+      "colorPath": "svg-color/autumn-harvest/barn-owl.svg",
+      "bwBytes": 847,
+      "colorBytes": 799,
+      "license": "MIT"
+    },
+    {
+      "id": "busy-squirrel",
+      "label": "Busy Squirrel",
+      "category": "autumn-harvest",
+      "categoryTitle": "Autumn & Harvest Nature",
+      "bwPath": "svg-bw/autumn-harvest/busy-squirrel.svg",
+      "colorPath": "svg-color/autumn-harvest/busy-squirrel.svg",
+      "bwBytes": 800,
+      "colorBytes": 752,
+      "license": "MIT"
+    },
+    {
+      "id": "caramel-apple",
+      "label": "Caramel Apple",
+      "category": "autumn-harvest",
+      "categoryTitle": "Autumn & Harvest Nature",
+      "bwPath": "svg-bw/autumn-harvest/caramel-apple.svg",
+      "colorPath": "svg-color/autumn-harvest/caramel-apple.svg",
+      "bwBytes": 581,
+      "colorBytes": 533,
+      "license": "MIT"
+    },
+    {
+      "id": "cozy-sweater",
+      "label": "Cozy Sweater",
+      "category": "autumn-harvest",
+      "categoryTitle": "Autumn & Harvest Nature",
+      "bwPath": "svg-bw/autumn-harvest/cozy-sweater.svg",
+      "colorPath": "svg-color/autumn-harvest/cozy-sweater.svg",
+      "bwBytes": 649,
+      "colorBytes": 601,
+      "license": "MIT"
+    },
+    {
+      "id": "cute-hedgehog",
+      "label": "Cute Hedgehog",
+      "category": "autumn-harvest",
+      "categoryTitle": "Autumn & Harvest Nature",
+      "bwPath": "svg-bw/autumn-harvest/cute-hedgehog.svg",
+      "colorPath": "svg-color/autumn-harvest/cute-hedgehog.svg",
+      "bwBytes": 810,
+      "colorBytes": 762,
+      "license": "MIT"
+    },
+    {
+      "id": "friendly-scarecrow",
+      "label": "Friendly Scarecrow",
+      "category": "autumn-harvest",
+      "categoryTitle": "Autumn & Harvest Nature",
+      "bwPath": "svg-bw/autumn-harvest/friendly-scarecrow.svg",
+      "colorPath": "svg-color/autumn-harvest/friendly-scarecrow.svg",
+      "bwBytes": 946,
+      "colorBytes": 898,
+      "license": "MIT"
+    },
+    {
+      "id": "cozy-cabin",
+      "label": "Cozy Cabin",
+      "category": "winter-cozy",
+      "categoryTitle": "Winter & Cozy Seasons",
+      "bwPath": "svg-bw/winter-cozy/cozy-cabin.svg",
+      "colorPath": "svg-color/winter-cozy/cozy-cabin.svg",
+      "bwBytes": 1260,
+      "colorBytes": 1212,
+      "license": "MIT"
+    },
+    {
+      "id": "gift-box",
+      "label": "Gift Box",
+      "category": "winter-cozy",
+      "categoryTitle": "Winter & Cozy Seasons",
+      "bwPath": "svg-bw/winter-cozy/gift-box.svg",
+      "colorPath": "svg-color/winter-cozy/gift-box.svg",
+      "bwBytes": 985,
+      "colorBytes": 937,
+      "license": "MIT"
+    },
+    {
+      "id": "gingerbread-person",
+      "label": "Gingerbread Person",
+      "category": "winter-cozy",
+      "categoryTitle": "Winter & Cozy Seasons",
+      "bwPath": "svg-bw/winter-cozy/gingerbread-person.svg",
+      "colorPath": "svg-color/winter-cozy/gingerbread-person.svg",
+      "bwBytes": 1068,
+      "colorBytes": 1020,
+      "license": "MIT"
+    },
+    {
+      "id": "happy-snowman",
+      "label": "Happy Snowman",
+      "category": "winter-cozy",
+      "categoryTitle": "Winter & Cozy Seasons",
+      "bwPath": "svg-bw/winter-cozy/happy-snowman.svg",
+      "colorPath": "svg-color/winter-cozy/happy-snowman.svg",
+      "bwBytes": 1806,
+      "colorBytes": 1758,
+      "license": "MIT"
+    },
+    {
+      "id": "hot-cocoa-mug",
+      "label": "Hot Cocoa Mug",
+      "category": "winter-cozy",
+      "categoryTitle": "Winter & Cozy Seasons",
+      "bwPath": "svg-bw/winter-cozy/hot-cocoa-mug.svg",
+      "colorPath": "svg-color/winter-cozy/hot-cocoa-mug.svg",
+      "bwBytes": 1146,
+      "colorBytes": 1098,
+      "license": "MIT"
+    },
+    {
+      "id": "ice-skate",
+      "label": "Ice Skate",
+      "category": "winter-cozy",
+      "categoryTitle": "Winter & Cozy Seasons",
+      "bwPath": "svg-bw/winter-cozy/ice-skate.svg",
+      "colorPath": "svg-color/winter-cozy/ice-skate.svg",
+      "bwBytes": 981,
+      "colorBytes": 933,
+      "license": "MIT"
+    },
+    {
+      "id": "knit-beanie",
+      "label": "Knit Beanie",
+      "category": "winter-cozy",
+      "categoryTitle": "Winter & Cozy Seasons",
+      "bwPath": "svg-bw/winter-cozy/knit-beanie.svg",
+      "colorPath": "svg-color/winter-cozy/knit-beanie.svg",
+      "bwBytes": 964,
+      "colorBytes": 916,
+      "license": "MIT"
+    },
+    {
+      "id": "marshmallows",
+      "label": "Marshmallows",
+      "category": "winter-cozy",
+      "categoryTitle": "Winter & Cozy Seasons",
+      "bwPath": "svg-bw/winter-cozy/marshmallows.svg",
+      "colorPath": "svg-color/winter-cozy/marshmallows.svg",
+      "bwBytes": 1566,
+      "colorBytes": 1518,
+      "license": "MIT"
+    },
+    {
+      "id": "acorn-nut",
+      "label": "Acorn Nut",
+      "category": "earth-science",
+      "categoryTitle": "Earth Day, Ecology & Science",
+      "bwPath": "svg-bw/earth-science/acorn-nut.svg",
+      "colorPath": "svg-color/earth-science/acorn-nut.svg",
+      "bwBytes": 714,
+      "colorBytes": 666,
+      "license": "MIT"
+    },
+    {
+      "id": "bicycle",
+      "label": "Bicycle",
+      "category": "earth-science",
+      "categoryTitle": "Earth Day, Ecology & Science",
+      "bwPath": "svg-bw/earth-science/bicycle.svg",
+      "colorPath": "svg-color/earth-science/bicycle.svg",
+      "bwBytes": 1067,
+      "colorBytes": 1019,
+      "license": "MIT"
+    },
+    {
+      "id": "bright-sun",
+      "label": "Bright Sun",
+      "category": "earth-science",
+      "categoryTitle": "Earth Day, Ecology & Science",
+      "bwPath": "svg-bw/earth-science/bright-sun.svg",
+      "colorPath": "svg-color/earth-science/bright-sun.svg",
+      "bwBytes": 1782,
+      "colorBytes": 1734,
+      "license": "MIT"
+    },
+    {
+      "id": "compost-bin",
+      "label": "Compost Bin",
+      "category": "earth-science",
+      "categoryTitle": "Earth Day, Ecology & Science",
+      "bwPath": "svg-bw/earth-science/compost-bin.svg",
+      "colorPath": "svg-color/earth-science/compost-bin.svg",
+      "bwBytes": 730,
+      "colorBytes": 682,
+      "license": "MIT"
+    },
+    {
+      "id": "garden-ladybug",
+      "label": "Garden Ladybug",
+      "category": "earth-science",
+      "categoryTitle": "Earth Day, Ecology & Science",
+      "bwPath": "svg-bw/earth-science/garden-ladybug.svg",
+      "colorPath": "svg-color/earth-science/garden-ladybug.svg",
+      "bwBytes": 823,
+      "colorBytes": 775,
+      "license": "MIT"
+    },
+    {
+      "id": "happy-earth",
+      "label": "Happy Earth",
+      "category": "earth-science",
+      "categoryTitle": "Earth Day, Ecology & Science",
+      "bwPath": "svg-bw/earth-science/happy-earth.svg",
+      "colorPath": "svg-color/earth-science/happy-earth.svg",
+      "bwBytes": 848,
+      "colorBytes": 800,
+      "license": "MIT"
+    },
+    {
+      "id": "honey-bee",
+      "label": "Honey Bee",
+      "category": "earth-science",
+      "categoryTitle": "Earth Day, Ecology & Science",
+      "bwPath": "svg-bw/earth-science/honey-bee.svg",
+      "colorPath": "svg-color/earth-science/honey-bee.svg",
+      "bwBytes": 826,
+      "colorBytes": 778,
+      "license": "MIT"
+    },
+    {
+      "id": "monarch-butterfly",
+      "label": "Monarch Butterfly",
+      "category": "earth-science",
+      "categoryTitle": "Earth Day, Ecology & Science",
+      "bwPath": "svg-bw/earth-science/monarch-butterfly.svg",
+      "colorPath": "svg-color/earth-science/monarch-butterfly.svg",
+      "bwBytes": 1128,
+      "colorBytes": 1080,
+      "license": "MIT"
+    },
+    {
+      "id": "baby-lamb",
+      "label": "Baby Lamb",
+      "category": "spring-garden",
+      "categoryTitle": "Spring Garden & Critters",
+      "bwPath": "svg-bw/spring-garden/baby-lamb.svg",
+      "colorPath": "svg-color/spring-garden/baby-lamb.svg",
+      "bwBytes": 1766,
+      "colorBytes": 1718,
+      "license": "MIT"
+    },
+    {
+      "id": "birdhouse",
+      "label": "Birdhouse",
+      "category": "spring-garden",
+      "categoryTitle": "Spring Garden & Critters",
+      "bwPath": "svg-bw/spring-garden/birdhouse.svg",
+      "colorPath": "svg-color/spring-garden/birdhouse.svg",
+      "bwBytes": 695,
+      "colorBytes": 647,
+      "license": "MIT"
+    },
+    {
+      "id": "busy-bee",
+      "label": "Busy Bee",
+      "category": "spring-garden",
+      "categoryTitle": "Spring Garden & Critters",
+      "bwPath": "svg-bw/spring-garden/busy-bee.svg",
+      "colorPath": "svg-color/spring-garden/busy-bee.svg",
+      "bwBytes": 939,
+      "colorBytes": 891,
+      "license": "MIT"
+    },
+    {
+      "id": "crunchy-carrot",
+      "label": "Crunchy Carrot",
+      "category": "spring-garden",
+      "categoryTitle": "Spring Garden & Critters",
+      "bwPath": "svg-bw/spring-garden/crunchy-carrot.svg",
+      "colorPath": "svg-color/spring-garden/crunchy-carrot.svg",
+      "bwBytes": 654,
+      "colorBytes": 606,
+      "license": "MIT"
+    },
+    {
+      "id": "flower-crown",
+      "label": "Flower Crown",
+      "category": "spring-garden",
+      "categoryTitle": "Spring Garden & Critters",
+      "bwPath": "svg-bw/spring-garden/flower-crown.svg",
+      "colorPath": "svg-color/spring-garden/flower-crown.svg",
+      "bwBytes": 5640,
+      "colorBytes": 5592,
+      "license": "MIT"
+    },
+    {
+      "id": "green-sprout",
+      "label": "Green Sprout",
+      "category": "spring-garden",
+      "categoryTitle": "Spring Garden & Critters",
+      "bwPath": "svg-bw/spring-garden/green-sprout.svg",
+      "colorPath": "svg-color/spring-garden/green-sprout.svg",
+      "bwBytes": 637,
+      "colorBytes": 589,
+      "license": "MIT"
+    },
+    {
+      "id": "painted-egg",
+      "label": "Painted Egg",
+      "category": "spring-garden",
+      "categoryTitle": "Spring Garden & Critters",
+      "bwPath": "svg-bw/spring-garden/painted-egg.svg",
+      "colorPath": "svg-color/spring-garden/painted-egg.svg",
+      "bwBytes": 932,
+      "colorBytes": 884,
+      "license": "MIT"
+    },
+    {
+      "id": "easter-basket",
+      "label": "Easter Basket",
+      "category": "spring-garden",
+      "categoryTitle": "Spring Garden & Critters",
+      "bwPath": "svg-bw/spring-garden/easter-basket.svg",
+      "colorPath": "svg-color/spring-garden/easter-basket.svg",
+      "bwBytes": 1077,
+      "colorBytes": 1029,
+      "license": "MIT"
+    },
+    {
+      "id": "compass-rose",
+      "label": "Compass Rose",
+      "category": "discovery-hunt",
+      "categoryTitle": "Classroom Discovery & Scavenger Hunt",
+      "bwPath": "svg-bw/discovery-hunt/compass-rose.svg",
+      "colorPath": "svg-color/discovery-hunt/compass-rose.svg",
+      "bwBytes": 704,
+      "colorBytes": 656,
+      "license": "MIT"
+    },
+    {
+      "id": "emerald-gem",
+      "label": "Emerald Gem",
+      "category": "discovery-hunt",
+      "categoryTitle": "Classroom Discovery & Scavenger Hunt",
+      "bwPath": "svg-bw/discovery-hunt/emerald-gem.svg",
+      "colorPath": "svg-color/discovery-hunt/emerald-gem.svg",
+      "bwBytes": 667,
+      "colorBytes": 619,
+      "license": "MIT"
+    },
+    {
+      "id": "forest-mushroom",
+      "label": "Forest Mushroom",
+      "category": "discovery-hunt",
+      "categoryTitle": "Classroom Discovery & Scavenger Hunt",
+      "bwPath": "svg-bw/discovery-hunt/forest-mushroom.svg",
+      "colorPath": "svg-color/discovery-hunt/forest-mushroom.svg",
+      "bwBytes": 686,
+      "colorBytes": 638,
+      "license": "MIT"
+    },
+    {
+      "id": "four-leaf-clover",
+      "label": "Four Leaf Clover",
+      "category": "discovery-hunt",
+      "categoryTitle": "Classroom Discovery & Scavenger Hunt",
+      "bwPath": "svg-bw/discovery-hunt/four-leaf-clover.svg",
+      "colorPath": "svg-color/discovery-hunt/four-leaf-clover.svg",
+      "bwBytes": 747,
+      "colorBytes": 699,
+      "license": "MIT"
+    },
+    {
+      "id": "gold-coin",
+      "label": "Gold Coin",
+      "category": "discovery-hunt",
+      "categoryTitle": "Classroom Discovery & Scavenger Hunt",
+      "bwPath": "svg-bw/discovery-hunt/gold-coin.svg",
+      "colorPath": "svg-color/discovery-hunt/gold-coin.svg",
+      "bwBytes": 761,
+      "colorBytes": 713,
+      "license": "MIT"
+    },
+    {
+      "id": "gold-crown",
+      "label": "Gold Crown",
+      "category": "discovery-hunt",
+      "categoryTitle": "Classroom Discovery & Scavenger Hunt",
+      "bwPath": "svg-bw/discovery-hunt/gold-crown.svg",
+      "colorPath": "svg-color/discovery-hunt/gold-crown.svg",
+      "bwBytes": 706,
+      "colorBytes": 658,
+      "license": "MIT"
+    },
+    {
+      "id": "gold-key",
+      "label": "Gold Key",
+      "category": "discovery-hunt",
+      "categoryTitle": "Classroom Discovery & Scavenger Hunt",
+      "bwPath": "svg-bw/discovery-hunt/gold-key.svg",
+      "colorPath": "svg-color/discovery-hunt/gold-key.svg",
+      "bwBytes": 688,
+      "colorBytes": 640,
+      "license": "MIT"
+    },
+    {
+      "id": "green-balloon",
+      "label": "Green Balloon",
+      "category": "discovery-hunt",
+      "categoryTitle": "Classroom Discovery & Scavenger Hunt",
+      "bwPath": "svg-bw/discovery-hunt/green-balloon.svg",
+      "colorPath": "svg-color/discovery-hunt/green-balloon.svg",
+      "bwBytes": 616,
+      "colorBytes": 568,
+      "license": "MIT"
+    }
+  ]
+}
